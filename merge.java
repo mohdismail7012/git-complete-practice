@@ -1,2 +1,2 @@
+Good day
 merging example
-good day
