@@ -1,2 +1,2 @@
+Welcome to merge
 merging example
-Welcome
