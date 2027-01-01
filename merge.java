@@ -1,3 +1,1 @@
-Welcome to merge
-Good day
-merging example
+This is from master branch
