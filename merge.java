@@ -1,1 +1,2 @@
- merging example
+merging example
+Welcome
